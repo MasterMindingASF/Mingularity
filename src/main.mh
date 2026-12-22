@@ -1,0 +1,3 @@
+int main() {
+	emit("Hello world");
+}
